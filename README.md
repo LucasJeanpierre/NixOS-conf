@@ -1,3 +1,4 @@
+
 # NixOS-conf
 NixOS configuration
 
@@ -19,4 +20,4 @@ nix-update
 ```
 
 ## Result
-<img width="1366" height="768" alt="Screenshot_2026-08-08_13-23-06" src="https://github.com/user-attachments/assets/a77a8db4-4954-4cdd-a039-9adc68e0e4ec" />
+<img width="1920" height="1200" alt="screen_example" src="https://github.com/user-attachments/assets/56a9fac7-63c9-4900-a81e-62dcda34f22f" />
