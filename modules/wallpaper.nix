@@ -15,7 +15,7 @@ let
     if [ "$index" -ge "$count" ]; then index=$((count - 1)); fi
     wallpaper="''${files[$index]}"
 
-    config_dir="/home/zeta/.config/cosmic/com.system76.CosmicBackground/v1"
+    config_dir="/home/zeta/.config/cosmic/com.system76.CosmicBackground.Dark/v1"
     mkdir -p "$config_dir"
     cat > "$config_dir/all" <<RON
 (
