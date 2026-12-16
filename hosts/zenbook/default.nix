@@ -3,6 +3,7 @@
 {
   imports = [ 
     ./hardware-configuration.nix
+    ../../modules/gaming.nix
     inputs.asus-numberpad-driver.nixosModules.default
   ];
 
