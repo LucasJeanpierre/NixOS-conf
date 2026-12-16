@@ -6,6 +6,7 @@
     htop
     screenfetch
     openssl
+    pciutils
   ];
 
   services.resolved.enable = true;
